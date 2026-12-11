@@ -122,9 +122,10 @@ Disponível para oportunidades presenciais, híbridas e remotas.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Kaique-ms27&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaique-ms27&layout=compact&langs_count=8&theme=github_dark&hide_border=true" />
+  <img height="165em" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img height="165em" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
+
 
 ## 👾 Contribution Graph
 
