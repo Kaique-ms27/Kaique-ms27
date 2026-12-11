@@ -122,8 +122,8 @@ Disponível para oportunidades presenciais, híbridas e remotas.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="./assets/stats.svg" alt="GitHub Stats" />
-  <img height="165em" src="./assets/top-langs.svg" alt="Top Languages" />
+  <img height="165" src="./assets/stats.svg?v=2" alt="GitHub Stats" />
+  <img height="165" src="./assets/top-langs.svg?v=2" alt="Top Languages" />
 </div>
 
 
