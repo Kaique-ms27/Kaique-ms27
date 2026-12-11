@@ -123,7 +123,7 @@ Disponível para oportunidades presenciais, híbridas e remotas.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://raw.githubusercontent.com/Kaique-ms27/Kaique-ms27/main/assets/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="./assets/stats.svg" alt="GitHub Stats" />
   <img height="165" src="https://raw.githubusercontent.com/Kaique-ms27/Kaique-ms27/main/assets/top-langs.svg" alt="Top Languages" />
 </div>
 
