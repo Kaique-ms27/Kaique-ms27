@@ -119,7 +119,6 @@ Estou aberto a oportunidades de **estágio e posições júnior** nas áreas de:
 
 Disponível para oportunidades presenciais, híbridas e remotas.
 
-## 📊 GitHub Stats
 
 ## 📊 GitHub Stats
 
@@ -127,6 +126,7 @@ Disponível para oportunidades presenciais, híbridas e remotas.
   <img height="165" src="https://raw.githubusercontent.com/Kaique-ms27/Kaique-ms27/main/assets/stats.svg" alt="GitHub Stats" />
   <img height="165" src="https://raw.githubusercontent.com/Kaique-ms27/Kaique-ms27/main/assets/top-langs.svg" alt="Top Languages" />
 </div>
+
 
 
 
