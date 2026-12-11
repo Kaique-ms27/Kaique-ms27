@@ -20,9 +20,9 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=Kaique-ms27&show_icons=true&theme=github_dark&hide_border=true
+          options: username=Kaique-ms27&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true
           path: assets/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Generate Top Languages
         uses: readme-tools/github-readme-stats-action@v1
@@ -30,7 +30,7 @@ jobs:
           card: top-langs
           options: username=Kaique-ms27&layout=compact&langs_count=8&theme=github_dark&hide_border=true
           path: assets/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Commit and Push
         run: |
