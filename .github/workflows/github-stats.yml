@@ -20,7 +20,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=Kaique-ms27&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true
+          options: username=Kaique-ms27&show_icons=true&theme=github_dark&hide_border=true
           path: assets/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
